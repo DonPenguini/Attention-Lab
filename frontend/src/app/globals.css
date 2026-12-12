@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 3.5%;
+  --foreground: 0 0% 96%;
+  --card: 240 4% 8%;
+  --card-foreground: 0 0% 96%;
+  --muted: 240 4% 14%;
+  --muted-foreground: 240 4% 62%;
+  --accent: 240 4% 16%;
+  --accent-foreground: 0 0% 96%;
+  --primary: 217 91% 62%;
+  --primary-foreground: 0 0% 100%;
+  --border: 240 4% 16%;
+  --radius: 0.75rem;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #090909;
+  color: hsl(var(--foreground));
+  font-family: Inter, ui-sans-system, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(245, 197, 66, 0.28);
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.14); border-radius: 8px; }
+
+/* Subtle motion only: token appearance, popup entrance, landing fade. */
+@keyframes token-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes popup-in {
+  from { opacity: 0; transform: scale(0.97) translateY(3px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-token-in { animation: token-in 240ms ease-out both; }
+.animate-popup-in { animation: popup-in 160ms ease-out both; transform-origin: top left; }
+.animate-fade-up { animation: fade-up 420ms ease-out both; }

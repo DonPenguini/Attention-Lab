@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.next/
+.env.local
+.env
+*.log
+model_cache/
+hf_cache/
+.DS_Store
